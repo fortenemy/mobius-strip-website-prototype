@@ -6,7 +6,7 @@ export function Applications() {
     {
       icon: Recycle,
       title: "Symbol Recyklingu",
-      description: "Najbardziej znane zastosowanie - trzy strzałki tworzące wstęgę Mobiusa reprezentują ciągły cykl.",
+      description: "Najbardziej znane zastosowanie - trzy strzałki tworzące wstęgę Möbiusa reprezentują ciągły cykl.",
       gradient: "from-green-500 to-emerald-500"
     },
     {
@@ -55,7 +55,7 @@ export function Applications() {
             Zastosowania w <span className="bg-gradient-to-r from-green-400 via-cyan-400 to-indigo-400 bg-clip-text text-transparent">Rzeczywistości</span>
           </h2>
           <p className="text-xl text-slate-400 max-w-3xl mx-auto">
-            Wstęga Mobiusa znajduje praktyczne zastosowanie w wielu dziedzinach - od przemysłu po sztukę
+            Wstęga Möbiusa znajduje praktyczne zastosowanie w wielu dziedzinach - od przemysłu po sztukę
           </p>
         </motion.div>
 

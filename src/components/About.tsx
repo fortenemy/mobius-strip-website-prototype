@@ -6,7 +6,7 @@ export function About() {
     {
       icon: Layers,
       title: "Jedna Strona",
-      description: "Wstęga Mobiusa posiada tylko jedną stronę - jeśli zaczniesz rysować linię wzdłuż powierzchni, wrócisz do punktu startowego po drugiej 'stronie'."
+      description: "Wstęga Möbiusa posiada tylko jedną stronę - jeśli zaczniesz rysować linię wzdłuż powierzchni, wrócisz do punktu startowego po drugiej 'stronie'."
     },
     {
       icon: RotateCw,
@@ -16,7 +16,7 @@ export function About() {
     {
       icon: Infinity,
       title: "Symbol Nieskończoności",
-      description: "Wstęga Mobiusa jest często używana jako symbol nieskończoności i ciągłości w matematyce i sztuce."
+      description: "Wstęga Möbiusa jest często używana jako symbol nieskończoności i ciągłości w matematyce i sztuce."
     }
   ];
 
@@ -31,7 +31,7 @@ export function About() {
           className="text-center mb-16"
         >
           <h2 className="text-5xl text-white mb-4">
-            Czym jest <span className="bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-transparent">Wstęga Mobiusa</span>?
+            Czym jest <span className="bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-transparent">Wstęga Möbiusa</span>?
           </h2>
           <p className="text-xl text-slate-400 max-w-3xl mx-auto">
             Powierzchnia topologiczna powstała przez sklejenie końców prostokątnego paska papieru po przekręceniu jednego z nich o 180°
