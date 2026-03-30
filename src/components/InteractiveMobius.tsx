@@ -263,7 +263,7 @@ export function InteractiveMobius() {
 
             <div className="mt-8 p-6 bg-indigo-500/10 border border-indigo-500/30 rounded-xl">
               <p className="text-indigo-300">
-                {twists === 1 && "Klasyczna wstęga Möbiusa - jedna strona, jedna krawędź. Powierzchnia nieorientowalna."}
+                {twists === 1 && "Klasyczna wstęga Mobiusa - jedna strona, jedna krawędź. Powierzchnia nieorientowalna."}
                 {twists === 2 && "Dwa przekręcenia tworzą powierzchnię orientowalną z dwiema stronami."}
                 {twists === 3 && "Trzy przekręcenia - znowu powierzchnia nieorientowalna, podobna do klasycznej wstęgi."}
                 {twists === 4 && "Cztery przekręcenia dają powierzchnię orientowalną."}
